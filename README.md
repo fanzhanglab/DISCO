@@ -36,22 +36,23 @@ See [datasets/](datasets/) for data loaders and [data/](data/) for instructions 
 ## Tutorials
 For each spatial omics dataset, we provide separate Jupyter notebooks for model training and testing, and for results visualization. Before running the training notebook, please update the input and output paths in the 'args' folder. Refer to the data preparation guide for input requirements and parameter descriptions. 
 
-- DISCO applied to human pulmonary fibrosis lung tissues 
-Identifying pulmonary fibrosis-associated DSP genes, localizing predictive regions, and predicting disease status in unseen tissue samples (Figure 4). 
- [Training and testing](tutorials/Tutorial_1.1_Train_DISCO_Lung_Data.ipynb) | [Results and visualization](tutorials/Tutorial_1.2_Visualize_DISCO_Lung_Data.ipynb)
+- **DISCO applied to human pulmonary fibrosis lung tissues**
+  Identifying pulmonary fibrosis-associated DSP genes, localizing predictive regions, and predicting disease status in unseen tissue samples (Figure 4). 
+  [Training and testing](tutorials/Tutorial_1.1_Train_DISCO_Lung_Data.ipynb) | [Results and visualization](tutorials/Tutorial_1.2_Visualize_DISCO_Lung_Data.ipynb)
 
-- DISCO applied to mouse lupus spleen tissues 
-Characterizing spatial protein expression patterns that distinguish lupus-prone and control mouse spleens (Figure 5).
+- **DISCO applied to mouse lupus spleen tissues** 
+  Characterizing spatial protein expression patterns that distinguish lupus-prone and control mouse spleens (Figure 5).
   [Training and testing](tutorials/Tutorial_2.1_Train_DISCO_Lupus_Data.ipynb) | [Results and visualization](tutorials/Tutorial_2.2_Visualize_Lupus_Results.ipynb)
 
-- DISCO spatial transcritpomics semi-simulation tutorial
-Generating semi-synthetic spatial transcriptomics datasets with predefined differential spatial patterns for benchmarking DSP detection (Figure 2&3).
+- **DISCO spatial transcritpomics semi-simulation tutorial**
+  Generating semi-synthetic spatial transcriptomics datasets with predefined differential spatial patterns for benchmarking DSP detection (Figure 2&3).
 
-- Figure 4: Human lung pulmonary fibrosis application. [Training](tutorials/Tutorial_1.1_Train_DISCO_Lung_Data.ipynb) and [visualization](tutorials/Tutorial_1.2_Visualize_DISCO_Lung_Data.ipynb) tutorials.
-- Figure 5: Mouse lupus spleen application. [Training](tutorials/Tutorial_2.1_Train_DISCO_Lupus_Data.ipynb) and [visualization](tutorials/Tutorial_2.2_Visualize_Lupus_Results.ipynb) tutorials.
 
 ## API Reference
 
+The API documentation provides detailed descriptions of DISCO's main functions and classes, including input parameters, default settings, and return values.
+
+See the [API Reference](docs/API.md) for details and usage examples.
 
 
 ## Citations
