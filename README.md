@@ -27,24 +27,27 @@ The GPU training tutorials require a CUDA-enabled PyTorch. See the [PyTorch inst
 
 ## Data Preparation
 
-1. **Human pulmonary fibrosis lung spatial transcriptomics** from [Spatial transcriptomics identifies molecular niche dysregulation associated with distal lung remodeling in pulmonary fibrosis](https://www.nature.com/articles/s41588-025-02080-x).The original data are available from [GEO GSE250346](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250346).
-2. **Mouse lupus spleen Spatial proteomics** from [Deep Profiling of Mouse Splenic Architecture with CODEX Multiplexed Imaging](https://doi.org/10.1016/j.cell.2018.07.010).The origional data are available from [Mendeley Data](https://pmc.ncbi.nlm.nih.gov/articles/6086938/).  .
-3. **Semi-synthetic spatial transcriptomics** generated using human Alzheimer's disease and control cortical tissues as templates from [Molecular signatures of resilience to Alzheimer’s disease in neocortical layer 4 neurons](https://www.nature.com/articles/s41467-026-68920-4). The original data are available from [Zenodo record 16703438](https://zenodo.org/records/16703438). 
+1. **Human pulmonary fibrosis lung spatial transcriptomics** from [Spatial transcriptomics identifies molecular niche dysregulation associated with distal lung remodeling in pulmonary fibrosis](https://www.nature.com/articles/s41588-025-02080-x).  
+  The original data are available from [GEO GSE250346](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE250346).
+2. **Mouse lupus spleen Spatial proteomics** from [Deep Profiling of Mouse Splenic Architecture with CODEX Multiplexed Imaging](https://doi.org/10.1016/j.cell.2018.07.010).  
+  The origional data are available from [Mendeley Data](https://pmc.ncbi.nlm.nih.gov/articles/6086938/).  .
+3. **Semi-synthetic spatial transcriptomics** generated using human Alzheimer's disease and control cortical tissues as templates from [Molecular signatures of resilience to Alzheimer’s disease in neocortical layer 4 neurons](https://www.nature.com/articles/s41467-026-68920-4).   
+  The original data are available from [Zenodo record 16703438](https://zenodo.org/records/16703438). 
 
 See [datasets/](datasets/) for data loaders and [data/](data/) for instructions on data preparation and input formats.
 
 ## Tutorials
 For each spatial omics dataset, we provide separate Jupyter notebooks for model training and testing, and for results visualization. Before running the training notebook, please update the input and output paths in the 'args' folder. Refer to the data preparation guide for input requirements and parameter descriptions. 
 
-- **DISCO applied to human pulmonary fibrosis lung tissues**
-  Identifying pulmonary fibrosis-associated DSP genes, localizing predictive regions, and predicting disease status in unseen tissue samples (Figure 4). 
+- **DISCO applied to human pulmonary fibrosis lung tissues**  
+  Identifying pulmonary fibrosis-associated DSP genes, localizing predictive regions, and predicting disease status in unseen tissue samples (Figure 4).   
   [Training and testing](tutorials/Tutorial_1.1_Train_DISCO_Lung_Data.ipynb) | [Results and visualization](tutorials/Tutorial_1.2_Visualize_DISCO_Lung_Data.ipynb)
 
-- **DISCO applied to mouse lupus spleen tissues** 
+- **DISCO applied to mouse lupus spleen tissues**   
   Characterizing spatial protein expression patterns that distinguish lupus-prone and control mouse spleens (Figure 5).
-  [Training and testing](tutorials/Tutorial_2.1_Train_DISCO_Lupus_Data.ipynb) | [Results and visualization](tutorials/Tutorial_2.2_Visualize_Lupus_Results.ipynb)
+  [Training and testing](tutorials/Tutorial_2.1_Train_DISCO_Lupus_Data.ipynb) | [Results and visualization](tutorials/Tutorial_2.2_Visualize_Lupus_Results.ipynb)  
 
-- **DISCO spatial transcritpomics semi-simulation tutorial**
+- **DISCO spatial transcritpomics semi-simulation tutorial**  
   Generating semi-synthetic spatial transcriptomics datasets with predefined differential spatial patterns for benchmarking DSP detection (Figure 2&3).
 
 
