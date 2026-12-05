@@ -41,7 +41,7 @@ For each spatial omics dataset, we provide separate Jupyter notebooks for model 
 
 - **DISCO applied to human pulmonary fibrosis lung tissues**  
   Identifying pulmonary fibrosis-associated DSP genes, localizing predictive regions, and predicting disease status in unseen tissue samples (Figure 4).   
-  [Training and testing](tutorials/Tutorial_1.1_Train_DISCO_Lung_Data.ipynb) | [Results and visualization](tutorials/Tutorial_1.2_Visualize_DISCO_Lung_Data.ipynb)
+  [Training and testing](tutorials/Tutorial_1.1_Train_DISCO_Lung_Data.ipynb) | [Results and visualization](tutorials/Tutorial_1.2_Visualize_DISCO_Lung_Results.ipynb)
 
 - **DISCO applied to mouse lupus spleen tissues**   
   Characterizing spatial protein expression patterns that distinguish lupus-prone and control mouse spleens (Figure 5).  
