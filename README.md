@@ -1,10 +1,10 @@
 # DISCO: Domain-Invariant Spatial Classification and pattern discOvery
 
-<!-- TODO: Insert manuscript Figure 1 -->
+An accurate and scalable deep learning method that predicts clinical condition-specific patterns for multi-sample spatial omics. 
 
 ## Overview
 
-<!-- TODO: Add the final method description. -->
+![](DISCO_overview.png)
 
 ## Installation
 
