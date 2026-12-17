@@ -1,10 +1,11 @@
-# DISCO: Domain-Invariant Spatial Classification and pattern discOvery
+# DISCO
 
 An accurate and scalable deep learning method that predicts clinical condition-specific patterns for multi-sample spatial omics. 
 
 ## Overview
 
 ![](DISCO_overview.png)
+As spatial omics studies expand to larger patient cohorts, identifying spatial expression patterns that consistently distinguish clinical conditions across individuals remains challenging. Here we present DISCO, a deep learning framework identifying genes with differential spatial patterns (DSP) predictive of clinical conditions. By integrating spatial representation learning with interpretable tissue-level prediction, DISCO **identifies DSP genes**, **localizes predictive tissue regions** and **classifies unseen tissues** without predefined annotations. In extensive semi-simulated benchmarks, DISCO accurately recovered diverse DSPs and maintained robust performance performed robustly across sample sizes. Applied to human lung spatial transcriptomics data, DISCO identified spatial patterns associated with pulmonary fibrosis and accurately classified tissues from independent donors unseen tissues. In mouse spleen spatial proteomics data, it revealed lupus-associated changes in tissue architecture, demonstrating applicability across omics modalities and disease tissues. DISCO enables scalable analysis of multi-condition spatial omics cohorts, with broad potential for spatial biomarker discovery and patient stratification. 
 
 ## Installation
 
