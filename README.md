@@ -68,6 +68,8 @@ See the [API Reference](docs/API.md) for details and usage examples.
 
 If you find DISCO useful in your research, please cite our manuscript:
 
+Nanxi Guo, Breanna Remigio, and Fan Zhang. **Accurate and scalable prediction of clinical condition-specific patterns for multi-sample spatial omics with DISCO.** *In submission.*
+
 
 ## Help, Suggestion and Contribution
 We encourage you to use [GitHub Issues](../../issues) for questions, suggestions, and bu reports. 
