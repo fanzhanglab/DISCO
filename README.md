@@ -17,7 +17,7 @@ As spatial omics studies expand to larger patient cohorts, identifying spatial e
 #### 1. Clone the repository 
 
 ```bash
-git clone <repository-url> DISCO
+git clone https://github.com/fanzhanglab/DISCO.git
 cd DISCO
 ```
 
